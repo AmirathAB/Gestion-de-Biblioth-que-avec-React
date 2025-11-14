@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* src/index.css */
+@import "tailwindcss";
+
+
+/* style.css */
+
+.library-manager {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.main-content {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.form-stats-section {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.list-section {
+    flex: 3;
+    padding: 20px;
+}
+
+/* --- Formulaire --- */
+.book-form-container, .library-stats {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+}
+
+.book-form div {
+    margin-bottom: 10px;
+}
+
+.book-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.book-form input[type="text"], 
+.book-form input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+/* --- Contrôles de Liste --- */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.filter-group button {
+    padding: 8px 15px;
+    margin-right: 5px;
+    cursor: pointer;
+    border: 1px solid #007bff;
+    background-color: white;
+    color: #007bff;
+    border-radius: 4px;
+}
+
+.filter-group button.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.search-input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1;
+    max-width: 400px;
+}
+
+/* --- Cartes de Livre --- */
+.book-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.book-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+.book-card.read {
+    border-left: 5px solid #28a745; /* Vert */
+    background-color: #f1fff4;
+}
+
+.book-card.unread {
+    border-left: 5px solid #dc3545; /* Rouge */
+    background-color: #fff4f4;
+}
+
+.status {
+    font-size: 0.95em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-actions button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.toggle-btn.mark {
+    background-color: #007bff;
+    color: white;
+}
+
+.toggle-btn.unmark {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-style: italic;
+}
